@@ -59,6 +59,7 @@ try {
     join(outputDir, "POSTS.json"),
     JSON.stringify({ posts }, null, 2) + "\n",
   );
+  console.log(`Wrote ${posts.length} post address(es) to ${outputDir}`);
 } catch (error) {
   const message = error instanceof Error ? error.message : String(error);
   console.error(`POSTS.json check failed: ${message}`);
